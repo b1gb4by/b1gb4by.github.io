@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://b1gb4by.github.io/en/</loc>
-    <lastmod>2026-08-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
@@ -13,6 +13,47 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://b1gb4by.github.io/en/"
+                />
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/engtags/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/engtags/grafana/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/engtags/grafana-alerting/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/engtags/loki/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/engtags/observability/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/posts/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://b1gb4by.github.io/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://b1gb4by.github.io/en/posts/"
+                />
+  </url><url>
+    <loc>https://b1gb4by.github.io/en/posts/2026-12-15-grafana-zero-vs-no-data/</loc>
+    <lastmod>2026-12-15T00:00:00+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://b1gb4by.github.io/posts/2026-12-15-grafana-zero-vs-no-data/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://b1gb4by.github.io/en/posts/2026-12-15-grafana-zero-vs-no-data/"
                 />
   </url><url>
     <loc>https://b1gb4by.github.io/en/vj/</loc>
@@ -31,33 +72,11 @@
     <loc>https://b1gb4by.github.io/en/engtags/dashboard-as-code/</loc>
     <lastmod>2025-12-10T12:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://b1gb4by.github.io/en/engtags/</loc>
-    <lastmod>2025-12-10T12:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://b1gb4by.github.io/en/engtags/git-sync/</loc>
     <lastmod>2025-12-10T12:00:00+00:00</lastmod>
   </url><url>
     <loc>https://b1gb4by.github.io/en/engtags/gitops/</loc>
     <lastmod>2025-12-10T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://b1gb4by.github.io/en/engtags/grafana/</loc>
-    <lastmod>2025-12-10T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://b1gb4by.github.io/en/engtags/observability/</loc>
-    <lastmod>2025-12-10T12:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://b1gb4by.github.io/en/posts/</loc>
-    <lastmod>2025-12-10T12:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://b1gb4by.github.io/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://b1gb4by.github.io/en/posts/"
-                />
   </url><url>
     <loc>https://b1gb4by.github.io/en/posts/2025-12-11-grafana-git-sync/</loc>
     <lastmod>2025-12-10T12:00:00+00:00</lastmod>

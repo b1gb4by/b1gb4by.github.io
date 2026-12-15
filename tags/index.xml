@@ -12,8 +12,36 @@
     <generator>Hugo</generator>
     <language>ja</language>
     <copyright>BigBaBy</copyright>
-    <lastBuildDate>Wed, 10 Dec 2025 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://b1gb4by.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grafana</title>
+      <link>https://b1gb4by.github.io/tags/grafana/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/tags/grafana/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Grafana Alerting</title>
+      <link>https://b1gb4by.github.io/tags/grafana-alerting/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/tags/grafana-alerting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Loki</title>
+      <link>https://b1gb4by.github.io/tags/loki/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/tags/loki/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Observability</title>
+      <link>https://b1gb4by.github.io/tags/observability/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/tags/observability/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Dashboard as Code</title>
       <link>https://b1gb4by.github.io/tags/dashboard-as-code/</link>
@@ -33,20 +61,6 @@
       <link>https://b1gb4by.github.io/tags/gitops/</link>
       <pubDate>Wed, 10 Dec 2025 12:00:00 +0000</pubDate>
       <guid>https://b1gb4by.github.io/tags/gitops/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Grafana</title>
-      <link>https://b1gb4by.github.io/tags/grafana/</link>
-      <pubDate>Wed, 10 Dec 2025 12:00:00 +0000</pubDate>
-      <guid>https://b1gb4by.github.io/tags/grafana/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Observability</title>
-      <link>https://b1gb4by.github.io/tags/observability/</link>
-      <pubDate>Wed, 10 Dec 2025 12:00:00 +0000</pubDate>
-      <guid>https://b1gb4by.github.io/tags/observability/</guid>
       <description></description>
     </item>
     <item>

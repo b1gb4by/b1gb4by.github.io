@@ -12,8 +12,15 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>BigBaBy</copyright>
-    <lastBuildDate>Wed, 10 Dec 2025 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://b1gb4by.github.io/en/engtags/observability/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Happens If I Change the Threshold While a Grafana Alert Is Firing?</title>
+      <link>https://b1gb4by.github.io/en/posts/2026-12-15-grafana-zero-vs-no-data/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/en/posts/2026-12-15-grafana-zero-vs-no-data/</guid>
+      <description>I changed the same threshold on two firing alerts. Only one stopped firing. I tested Threshold and Math in Grafana OSS v13.4.0 and v13.3.2 and traced the reset in Loki.</description>
+    </item>
     <item>
       <title>Trying Out Grafana&#39;s Git Sync Feature (OSS Edition)</title>
       <link>https://b1gb4by.github.io/en/posts/2025-12-11-grafana-git-sync/</link>

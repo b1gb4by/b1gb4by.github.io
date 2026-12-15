@@ -1,0 +1,49 @@
+apiVersion: 1
+groups:
+  - orgId: 1
+    name: every-10s
+    folder: Advent
+    interval: 10s
+    rules:
+      - uid: advent-threshold
+        title: Draft-Threshold
+        condition: B
+        for: 40s
+        noDataState: NoData
+        execErrState: Error
+        data:
+          - refId: A
+            datasourceUid: __expr__
+            model:
+              refId: A
+              type: math
+              expression: '0'
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: threshold
+              expression: A
+              conditions:
+                - evaluator:
+                    type: lt
+                    params: [1024]
+      - uid: advent-math
+        title: Draft-Math
+        condition: B
+        for: 40s
+        noDataState: NoData
+        execErrState: Error
+        data:
+          - refId: A
+            datasourceUid: __expr__
+            model:
+              refId: A
+              type: math
+              expression: '0'
+          - refId: B
+            datasourceUid: __expr__
+            model:
+              refId: B
+              type: math
+              expression: '$A < 1024'

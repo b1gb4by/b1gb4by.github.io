@@ -12,8 +12,15 @@
     <generator>Hugo</generator>
     <language>ja</language>
     <copyright>BigBaBy</copyright>
-    <lastBuildDate>Wed, 10 Dec 2025 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://b1gb4by.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grafanaのアラートって、発火中に閾値を変えたらどうなるんだっけ？</title>
+      <link>https://b1gb4by.github.io/posts/2026-12-15-grafana-zero-vs-no-data/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://b1gb4by.github.io/posts/2026-12-15-grafana-zero-vs-no-data/</guid>
+      <description>原稿はずっと0バイトなのに、閾値を変えたら片方のアラートだけ一旦解消されました。Grafana OSS v13.4.0とv13.3.2でThresholdとMathを試し、Lokiで履歴を追ってみました。</description>
+    </item>
     <item>
       <title>GrafanaのGit Sync機能を試してみた (OSS版)</title>
       <link>https://b1gb4by.github.io/posts/2025-12-11-grafana-git-sync/</link>

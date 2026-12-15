@@ -1,0 +1,24 @@
+version,event_time_jst,rule,from_state,to_state,A,B
+13.4.0,2026-12-15T19:53:00+09:00,Draft-Math,Normal,Pending,0,1
+13.4.0,2026-12-15T19:53:00+09:00,Draft-Threshold,Normal,Pending,0,1
+13.4.0,2026-12-15T19:53:20+09:00,Draft-Math,Pending,Normal (Updated),,
+13.4.0,2026-12-15T19:53:20+09:00,Draft-Math,Normal,Pending,0,1
+13.4.0,2026-12-15T19:53:40+09:00,Draft-Threshold,Pending,Alerting,0,1
+13.4.0,2026-12-15T19:54:00+09:00,Draft-Math,Pending,Alerting,0,1
+13.4.0,2026-12-15T19:54:30+09:00,Draft-Math,Alerting,Normal (Updated),,
+13.4.0,2026-12-15T19:54:30+09:00,Draft-Math,Normal,Pending,0,1
+13.4.0,2026-12-15T19:55:10+09:00,Draft-Math,Pending,Alerting,0,1
+13.3.2,2026-12-15T19:29:50+09:00,Draft-Math,Normal,Pending,0,1
+13.3.2,2026-12-15T19:29:50+09:00,Draft-Threshold,Normal,Pending,0,1
+13.3.2,2026-12-15T19:30:10+09:00,Draft-Math,Pending,Normal (Updated),,
+13.3.2,2026-12-15T19:30:10+09:00,Draft-Math,Normal,Pending,0,1
+13.3.2,2026-12-15T19:30:15+09:00,Draft-Threshold,Pending,Normal (Updated),,
+13.3.2,2026-12-15T19:30:10+09:00,Draft-Threshold,Normal,Pending,0,1
+13.3.2,2026-12-15T19:30:50+09:00,Draft-Math,Pending,Alerting,0,1
+13.3.2,2026-12-15T19:30:50+09:00,Draft-Threshold,Pending,Alerting,0,1
+13.3.2,2026-12-15T19:31:00+09:00,Draft-Math,Alerting,Normal (Updated),,
+13.3.2,2026-12-15T19:31:00+09:00,Draft-Math,Normal,Pending,0,1
+13.3.2,2026-12-15T19:31:05+09:00,Draft-Threshold,Alerting,Normal (Updated),,
+13.3.2,2026-12-15T19:31:00+09:00,Draft-Threshold,Normal,Pending,0,1
+13.3.2,2026-12-15T19:31:40+09:00,Draft-Math,Pending,Alerting,0,1
+13.3.2,2026-12-15T19:31:40+09:00,Draft-Threshold,Pending,Alerting,0,1
